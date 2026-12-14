@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- This repo uses SHA-256 Git object IDs. SourceLink accepts only SHA-1 commit hashes. -->
+    <SuppressImplicitGitSourceLink>true</SuppressImplicitGitSourceLink>
+  </PropertyGroup>
+</Project>
