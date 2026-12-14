@@ -4,8 +4,11 @@ ASP.NET Core API on .NET 10.
 
 ## Run
 
+From the API directory:
+
 ```bash
-dotnet run --project src/CoastNet --launch-profile http
+cd apps/LedgerApi
+dotnet run --launch-profile http
 ```
 
 ## Health

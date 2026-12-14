@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace CoastNet.Controllers;
+namespace LedgerApi.Controllers;
 
 [ApiController]
 [Route("health")]
